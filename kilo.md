@@ -10,34 +10,25 @@
 - User Story: As a Brother and Marvel fan, I want to make a higher or lower power level game per request of   my brother, so he can test his marvel knowledge.
 - Target Audience: My Little Brother
 
-
-
-# KILO - Final Project Handoff
-
 ## 1. Production App
 
 - **Application Name:** Marvel Higher or Lower
 - **Production Application:** https://hayden.barrycumbie.com
 - **Development Application:** https://golf-render-knight.onrender.com
 - **GitHub Repository:** https://github.com/haydenknight88/fullstack-brain-bucket
-- **Brief Description:** [Explain what the application does and who it is intended for.]
 
 ## 2. Final Release
 
 - **Release Version:** v1.0-capstone
-- **Release Date:** [Date]
-- **GitHub Release:** [Link to the GitHub release]
-- **Production Deployment:** [Link to the production application]
-- **Release Status:** [Explain whether the final version was tested and deployed successfully.]
+- **Release Date:** 11/30/2026
+- **Release Status:** PROD works completely along with the game being "finished". Always can add more but works entirley.
 
 ## 3. Capabilities
 
-- [Describe the main gameplay and how users play.]
-- [Describe the character roster and randomized matchups.]
-- [Explain the scoring and streak system.]
-- [Describe the six Infinity Stone power-ups and what each does.]
-- [Explain how high scores are saved.]
-- [Mention any other completed features.]
+- The game works as a higher or lower game using Marvel official power levels to decide which character is stronger. Users will pick whether they believe the character on the right is higher in level or lower than the one on the left.
+- As of now there are about 60 characters using a random system to make the character selection different for each game.
+- There is a perk system using the Infinity Stones that can be earned as you get a higher score.
+- I used an API to save the high score so whoever gets the highest score will hold the high score for everyone. I plan to make this clear and have a personal high score vs the global.
 
 ## 4. Important Decisions
 
@@ -50,29 +41,23 @@
 
 ## 5. What Changed After JULIETT
 
-- **Feedback Received:** [Describe feedback received during or after the JULIETT demonstration.]
-- **Changes Made:** [List the features, fixes, or improvements made afterward.]
-- **Changes Not Completed:** [Mention suggestions or improvements that were not completed.]
+- **Changes Made:** I improved the API and added a larger roster of characters.
+- **Changes Not Completed:** Possible new game modes as well as many more characters.
 
 ## 6. Known Issues
 
-- [List any bugs or unfinished features.]
-- [List any limitations of the current application.]
-- [Mention any hosting, database, or deployment concerns.]
-- [Explain anything a future developer should know before making changes.]
+- Need more guidance to explain the game before users play it
+- Had GCP problems due to lack of credits but should be fixed.
 
 ## 7. Next Steps
 
 - **Development Improvements:** [Describe features or improvements that could be added.]
 - **Maintenance:** [Describe updates or maintenance the application may need.]
-- **Future Development:** [Explain what a future student or developer could work on next.]
+- **Future Development:** New ch
 
 ## 8. Individual Reports
 
 - **Individual Report:** [Link to your individual report.]
-- **Other Team Member Reports:** [Add each team member's name and report link, if applicable.]
-
----
 
 # Technical Handoff
 
