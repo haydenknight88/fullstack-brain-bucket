@@ -32,12 +32,11 @@
 
 ## 4. Important Decisions
 
-- **Frontend:** [Explain the technologies used and why.]
-- **Backend:** [Explain the technologies used and why.]
-- **Database:** [Explain what data is stored and why MongoDB was used.]
-- **Character Data:** [Explain how character names, images, and power levels are managed.]
-- **Deployment:** [Explain the DEV-to-MAIN workflow and how production is deployed.]
-- **Other Decisions:** [Include any important design or technical decisions.]
+- **Frontend:** HTML, CSS, Bootstrap, JavaScript
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB
+- **Character Data:** Array containing character names
+- **Deployment:** Github, GCP, Render
 
 ## 5. What Changed After JULIETT
 
@@ -51,15 +50,7 @@
 
 ## 7. Next Steps
 
-- **Development Improvements:** [Describe features or improvements that could be added.]
-- **Maintenance:** [Describe updates or maintenance the application may need.]
-- **Future Development:** New ch
-
-## 8. Individual Reports
-
-- **Individual Report:** [Link to your individual report.]
-
-# Technical Handoff
+- **Future Development:** New characters, new game modes, and possibly new perk systems.
 
 ## 9. Application Architecture
 
@@ -70,75 +61,55 @@
 - **Images:** `public/images/`
 - **Backend:** `server/app.js`
 - **Database Connection:** `server/mongo.js`
-- **Architecture Description:** [Explain how the frontend, Express backend, and MongoDB work together.]
 
-## 10. Dependencies and Tools
+## 10. Major Dependencies 
 
-- **Programming Languages:** [List languages used.]
-- **Frameworks/Libraries:** [List frameworks and libraries, such as Express and Bootstrap.]
-- **Runtime:** [List the Node.js version, if known.]
-- **Database:** MongoDB Atlas
-- **Hosting:** Google Cloud Platform (production), Render (development)
-- **Version Control:** Git and GitHub
 - **CI/CD:** GitHub Actions
-- **Other Tools:** [List any other important tools.]
+- **Other Tools:** PM2, Nginx, NPM
 
-## 11. Environment Variables and Configuration
+## 11. ENV Variables
 
-List the required environment variable names only. Do not include secret values.
+- `MONGO_URI` — Application connection to MongoDb
+- **ENV File:** `server/.env`
+- **Git Ignore:** Using .gitignore to protect DB
 
-- `MONGO_URI` — [Explain what it connects to.]
-- **Environment File:** `server/.env`
-- **Git Ignore:** [Explain how the environment file is kept out of GitHub.]
-- **Other Configuration:** [List any additional required settings.]
+## 12. Local Setup
 
-## 12. Local Setup Instructions
-
-1. [Explain how to clone the GitHub repository.]
-2. [Explain how to navigate to the server directory.]
-3. [Explain how to install dependencies.]
-4. [Explain how to create and configure the `.env` file.]
-5. [Explain how to start the application.]
-6. [Explain how to access the local application in a browser.]
+1. Clone the REPO
+2. Navigate to server dir
+3. Install NPM
+4. Create/config .env file
+5. Start application
+6. Open localhost in browser
 
 ## 13. Database and Data
 
 - **Database:** `marvel_game`
 - **Collection:** `highscores`
-- **Data Stored:** [Explain what information is saved.]
-- **API Endpoints:**
-  - `GET /api/highscore` — [Explain what it does.]
-  - `POST /api/highscore` — [Explain what it does.]
-- **Database Access:** [Explain who has access and how a future developer can obtain authorized access.]
-- **Backup/Export:** [Explain whether a database backup or export was created and where it is stored.]
+- **Data Stored:** Global High scores
 
-## 14. Deployment Instructions
-
+## 14. Deployment
+- **Repo** [https://github.com/haydenknight88/fullstack-brain-bucket]
 - **Development Branch:** `dev`
 - **Production Branch:** `main`
-- **Development Hosting:** Render
-- **Production Hosting:** Google Cloud Platform
+- **Dev Hosting:** Render
+- **PROD Hosting:** Google Cloud Platform
 - **GitHub Actions Workflow:** `.github/workflows/re-deploy-main-to-gcp.yml`
-- **Deployment Process:** [Explain how changes move from DEV to MAIN and are deployed to production.]
-- **Production Verification:** [Explain how you confirmed the deployed application works.]
 
-## 15. Ownership and Project Maintenance
+## 15. Ownership
 
-- **GitHub Repository Owner:** [Who owns or controls the repository?]
-- **Domain:** `hayden.barrycumbie.com`
-- **Google Cloud Project:** [Identify who controls the GCP project and billing.]
-- **MongoDB Atlas:** [Identify who controls the database account.]
-- **Render:** [Identify who controls the development hosting account.]
-- **Credentials and Access:** [Explain how future maintainers can request access. Do not include passwords, tokens, or secret values.]
-- **Long-Term Plan:** [Explain whether the project will remain online, be transferred, or be shut down.]
+- **GitHub Repository Owner:** haydenknight88
+- **Domain:** [hayden.barrycumbie.com]
+- **Google Cloud Project:** Hayden Knight
+- **MongoDB Atlas:** Hayden Knight
+- **Render:** Hayden Knight
+- Everything is owned by me therefore nothing will be transferred or deleted leading to easy handoff if wannted.
 
 ## 16. Final Cleanup and Security
 
-- [Confirm that the final code is committed and pushed.]
-- [Confirm that the final release/tag has been created.]
-- [Explain whether a database backup or export was made.]
-- [Explain whether unused accounts, collaborators, or access permissions were reviewed.]
-- [Explain whether unused cloud resources were removed.]
-- [Explain whether credentials or tokens need to be rotated or revoked.]
-- [Document any security concerns or unresolved investigation items honestly.]
+- Repo up to date
+- Database working
+- GCP works and up to date
+- Eventually will need to refresh credits
+
 
